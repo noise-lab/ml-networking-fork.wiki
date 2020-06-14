@@ -7,6 +7,7 @@ Welcome to the ML-Networking-Primer wiki!
 ## Datasets
 
 * [Network Intrusion Detection Data](https://www.unb.ca/cic/datasets/)
+* [UC Irvine IDS/Botnet Dataset](https://archive.ics.uci.edu/ml/datasets/detection_of_IoT_botnet_attacks_N_BaIoT)
 
 ## Resources
 
