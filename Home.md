@@ -11,5 +11,5 @@ Welcome to the ML-Networking-Primer wiki!
 
 ## Resources
 
-* Wireshark https://wireshark.org/
-* University of Chicago IoT Lab https://cdac.uchicago.edu/iot-lab/
+* [Wireshark](https://wireshark.org/)
+* [University of Chicago IoT Lab](https://cdac.uchicago.edu/iot-lab/)
