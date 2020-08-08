@@ -2,6 +2,19 @@ Welcome to the ML-Networking-Primer wiki!
 
 ## Project Ideas
 
+* Past Project Examples
+  * Intrusion Detection Models Using Machine Learning
+  * Use of Machine Learning for DDoS Classification
+  * Traffic Classification Based on Machine Learning Methods
+  * Android Malware Classification Using Network Traffic
+  * Predict DNS Request/Response Using Logistic Regression
+
+
+
+
+
+
+
 ## Research Papers
 
 ## Datasets
