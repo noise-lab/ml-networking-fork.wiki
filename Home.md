@@ -9,17 +9,11 @@ Welcome to the ML-Networking-Primer wiki!
   * Android Malware Classification Using Network Traffic
   * Predict DNS Request/Response Using Logistic Regression
 
-
-
-
-
-
-
 ## Research Papers
 
 ## Datasets
 
-* [Network Intrusion Detection Data](https://www.unb.ca/cic/datasets/)
+* [CIC Network Intrusion Detection Data (CICIDS)](https://www.unb.ca/cic/datasets/)
 * [UC Irvine IDS/Botnet Dataset](https://archive.ics.uci.edu/ml/datasets/detection_of_IoT_botnet_attacks_N_BaIoT)
 
 ## Tools
