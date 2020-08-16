@@ -1,5 +1,7 @@
 Welcome to the ML-Networking-Primer wiki!
 
+
+
 ## Project Ideas
 
 * Past Project Examples
@@ -11,8 +13,10 @@ Welcome to the ML-Networking-Primer wiki!
 
 ## Research Papers
 
-* [nPrint: A Standard Data Representation for Network Traffic Analysis](https://arxiv.org/abs/2008.02695) **Tool**: [nPrint](https://nprint.github.io/nprint/)
-* [A Comparative Study of Network Traffic Representations for Novelty Detection](https://arxiv.org/abs/2006.16993) **Tool**: [netml](https://github.com/chicago-cdac/netml)
+| Paper                                                                        | Tool   |
+|------------------------------------------------------------------------------|--------|
+| [nPrint: A Standard Data Representation for Network Traffic Analysis](https://arxiv.org/abs/2008.02695)          | [nPrint](https://nprint.github.io/nprint/) |
+| [A Comparative Study of Network Traffic Representations for Novelty Detection](https://arxiv.org/abs/2006.16993) | [netml](https://github.com/chicago-cdac/netml)  |
 
 ## Datasets
 
