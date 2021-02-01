@@ -22,6 +22,10 @@ Welcome to the ML-Networking-Primer wiki!
 
 * [CIC Network Intrusion Detection Data (CICIDS)](https://www.unb.ca/cic/datasets/)
 * [UC Irvine IDS/Botnet Dataset](https://archive.ics.uci.edu/ml/datasets/detection_of_IoT_botnet_attacks_N_BaIoT)
+* [TLS Handshake Dataset](https://haystack.mobi/datasets.html)
+* [NetML Challenge and Datasets (2020)](https://github.com/ACANETS/NetML-Competition2020)
+* [MAWI Traffic Traces](http://mawi.wide.ad.jp/mawi/)
+
 
 ## Tools
 
